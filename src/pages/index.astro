@@ -1,0 +1,196 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectShowcase from "../components/ProjectShowcase.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+
+const projects = (await getCollection("projects")).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const email = "Vasilisatarasenko001@gmail.com";
+---
+
+<BaseLayout>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <SiteHeader />
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Electrical engineering · Embedded systems
+          </p>
+          <h1>Engineering systems that can be <em>measured, tested, and trusted.</em></h1>
+          <p class="hero-intro">
+            I’m Vasilisa Tarasenko, a rising third-year Electrical Engineering
+            student at the University of North Texas. I build embedded systems
+            by connecting sensor behavior, state-driven firmware, hardware
+            feedback, and clear technical evidence.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">
+              Review my engineering work <span aria-hidden="true">↘</span>
+            </a>
+            <a class="button button-secondary" href={`mailto:${email}`}>
+              Discuss an internship
+            </a>
+          </div>
+
+          <dl class="hero-facts">
+            <div><dt>Education</dt><dd>B.S. Electrical Engineering</dd></div>
+            <div><dt>Academic stage</dt><dd>Rising third-year student</dd></div>
+            <div><dt>Current focus</dt><dd>Embedded hardware + firmware</dd></div>
+          </dl>
+        </div>
+
+        <aside class="signal-card" aria-label="Engineering portfolio summary">
+          <div class="signal-card-header">
+            <span>Engineering record</span>
+            <span class="live-label"><span aria-hidden="true"></span> Active</span>
+          </div>
+          <div class="signal-readout">
+            <p>Current direction</p>
+            <strong>Embedded systems</strong>
+            <span>Sense · Decide · Communicate · Verify</span>
+          </div>
+          <div class="portfolio-counts">
+            <div><strong>01</strong><span>validated prototype</span></div>
+            <div><strong>01</strong><span>project in development</span></div>
+            <div><strong>02</strong><span>public engineering repositories</span></div>
+          </div>
+          <ul class="focus-list">
+            <li><span>01</span>Sensor integration</li>
+            <li><span>02</span>State-machine design</li>
+            <li><span>03</span>Hardware debugging</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Technical focus">
+      <div class="shell proof-grid">
+        <p><span>Platform</span>Raspberry Pi Pico 2</p>
+        <p><span>Firmware</span>MicroPython · Python</p>
+        <p><span>Interfaces</span>I²C · GPIO</p>
+        <p><span>Practice</span>Calibrate · Test · Document</p>
+      </div>
+    </section>
+
+    <section class="section project-section" id="work">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected engineering work</p>
+            <h2>Evidence first. Every claim tied to the work.</h2>
+          </div>
+          <p>
+            One completed prototype with recorded state-transition evidence, and
+            one developing concept shown at its actual verified stage.
+          </p>
+        </div>
+        <div class="project-stack">
+          {projects.map((project, index) => <ProjectShowcase {project} {index} />)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="about">
+      <div class="shell process-layout">
+        <div class="process-intro">
+          <p class="eyebrow">Engineering approach</p>
+          <h2>Curiosity, made observable.</h2>
+          <p>
+            I am developing a disciplined process for work where hardware
+            behavior, software decisions, and human feedback must agree.
+          </p>
+        </div>
+        <ol class="process-list">
+          <li>
+            <span>01</span>
+            <div><h3>Frame the system</h3><p>Define inputs, outputs, interfaces, constraints, and failure modes before implementation.</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><h3>Make behavior visible</h3><p>Use explicit states, telemetry, diagrams, and hardware feedback so decisions can be traced.</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><h3>Test the transitions</h3><p>Exercise real conditions, record outcomes, and refine thresholds or timing from evidence.</p></div>
+          </li>
+          <li>
+            <span>04</span>
+            <div><h3>Document the limits</h3><p>Separate validated behavior from future work so another engineer can evaluate the result honestly.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="shell">
+        <div class="section-heading compact-heading">
+          <div>
+            <p class="eyebrow">Technical foundation</p>
+            <h2>Growing across the hardware–software boundary.</h2>
+          </div>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <span class="skill-number">01</span>
+            <h3>Embedded & electronics</h3>
+            <ul><li>Raspberry Pi Pico 2</li><li>MicroPython</li><li>I²C and GPIO</li><li>Environmental sensors</li><li>OLED, LEDs, and buzzers</li></ul>
+          </article>
+          <article>
+            <span class="skill-number">02</span>
+            <h3>Engineering methods</h3>
+            <ul><li>State-machine design</li><li>Baseline calibration</li><li>Hysteresis and timing</li><li>Fault handling</li><li>Hardware debugging</li></ul>
+          </article>
+          <article>
+            <span class="skill-number">03</span>
+            <h3>Tools & communication</h3>
+            <ul><li>Python</li><li>Git and GitHub</li><li>PlantUML</li><li>Technical documentation</li><li>Test evidence and analysis</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" aria-labelledby="education-title">
+      <div class="shell education-card">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">University of North Texas</h2>
+          <p>Bachelor of Science in Electrical Engineering</p>
+        </div>
+        <div class="education-year">
+          <span>Upcoming</span>
+          <strong>Year 3</strong>
+          <p>Building a deeper foundation in circuits, embedded systems, programming, and engineering analysis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="shell contact-layout">
+        <div>
+          <p class="eyebrow eyebrow-light">Internship conversations</p>
+          <h2>Looking for an engineer in the making?</h2>
+        </div>
+        <div class="contact-copy">
+          <p>I’m interested in opportunities to learn, contribute, and build at the intersection of electronics and software.</p>
+          <a class="contact-email" href={`mailto:${email}`}>{email} <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/vasilisatarasenko/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Vasikora" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <SiteFooter />
+</BaseLayout>

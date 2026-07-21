@@ -1,0 +1,18 @@
+---
+const home = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/`;
+---
+
+<header class="site-header">
+  <div class="shell nav-shell">
+    <a class="brand" href={`${home}#top`} aria-label="Vasilisa Tarasenko, home">
+      <span class="brand-mark" aria-hidden="true">VT</span>
+      <span class="brand-name">Vasilisa Tarasenko</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href={`${home}#work`}>Work</a>
+      <a href={`${home}#about`}>Approach</a>
+      <a href={`${home}#skills`}>Skills</a>
+      <a href={`${home}#contact`}>Contact</a>
+    </nav>
+  </div>
+</header>
