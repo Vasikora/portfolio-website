@@ -335,11 +335,6 @@ a {
   background: #2d608f;
 }
 
-.button-secondary {
-  background: rgba(255, 255, 255, 0.78);
-  color: var(--blue-deep);
-}
-
 .direction-card {
   position: relative;
   overflow: hidden;
@@ -1244,22 +1239,57 @@ a {
   color: var(--navy-soft);
 }
 
-.contact-email {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+.contact-options {
+  display: grid;
+  gap: 12px;
   margin-top: 34px;
-  padding: 19px 0;
-  border-block: 1px solid #bcd2e3;
-  color: var(--blue-deep);
-  font-size: clamp(0.92rem, 1.8vw, 1.12rem);
-  font-weight: 700;
 }
 
-.contact-email:hover,
-.contact-email:focus-visible {
-  color: #aa5e84;
+.contact-option {
+  display: grid;
+  gap: 7px;
+  padding: 20px 22px;
+  border: 1px solid #bfd4e5;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: var(--shadow-soft);
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+
+.contact-option:nth-child(2) {
+  border-color: #e6d1e1;
+  background: rgba(255, 247, 251, 0.82);
+}
+
+.contact-option:hover,
+.contact-option:focus-visible {
+  border-color: var(--blue);
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.contact-option > span {
+  color: var(--blue-deep);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-option strong {
+  color: var(--navy);
+  font-size: clamp(0.86rem, 1.6vw, 1rem);
+  overflow-wrap: anywhere;
+}
+
+.contact-option small {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.contact-option small b {
+  color: var(--pink);
 }
 
 .social-links {
@@ -1520,10 +1550,8 @@ summary:focus-visible {
     padding: 28px;
   }
 
-  .contact-email {
-    align-items: flex-start;
-    font-size: 0.78rem;
-    overflow-wrap: anywhere;
+  .contact-option {
+    padding: 18px;
   }
 
   .footer-layout {
