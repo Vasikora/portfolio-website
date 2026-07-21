@@ -7,7 +7,7 @@ discipline: Embedded systems concept
 status: In development
 statusTone: development
 visual: console
-summary: An embedded desk-monitor concept intended to detect whether someone is present and update a visible status automatically. The current repository documents the first verified milestone—bringing up and identifying the MicroPython runtime on the Pico 2.
+summary: An embedded desk-monitor concept intended to sense when someone is present and create a more comfortable workspace through automatic status and lighting behavior. The current repository documents the first verified milestone—bringing up and identifying the MicroPython runtime on the Pico 2.
 repository: https://github.com/Vasikora/pico2-smart-desk-presence-monitor
 technologies:
   - Raspberry Pi Pico 2
@@ -15,6 +15,7 @@ technologies:
   - Sensor evaluation
   - State modeling
   - Hardware prototyping
+  - PyCharm
 metrics:
   - value: "01"
     label: verified milestone
@@ -24,7 +25,7 @@ metrics:
     label: project phase
 story:
   - label: Goal
-    copy: Create a desk system that can infer presence and communicate availability without requiring manual status changes.
+    copy: Create a desk system that can infer presence and support a comfortable workspace with automatic status and lighting behavior.
   - label: Current work
     copy: Verified the Pico 2 execution environment and captured implementation, version, and board identification as the project’s bring-up baseline.
   - label: Engineering focus

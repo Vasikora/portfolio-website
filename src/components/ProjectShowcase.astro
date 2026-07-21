@@ -17,87 +17,81 @@ const isPrototype = data.visual === "prototype";
 ---
 
 <article class:list={["project-card", !isPrototype && "project-development"]}>
-  {
-    isPrototype ? (
-      <div class="project-gallery">
-        <figure class="project-image project-image-main">
-          <Image
-            src={normalState}
-            alt="Raspberry Pi Pico 2 air-quality monitor operating in its normal state"
-            layout="constrained"
-            widths={[520, 760, 980]}
-          />
-          <figcaption>
-            <span class="image-status">
-              <span aria-hidden="true" /> Prototype operational
-            </span>
-            <span>Normal state</span>
-          </figcaption>
-        </figure>
-        <div class="project-thumbnails">
-          <figure class="project-image">
+  <div class="project-visual">
+    {
+      isPrototype ? (
+        <div class="project-gallery">
+          <figure class="project-image project-image-main">
             <Image
-              src={alertState}
-              alt="Air-quality monitor displaying its alert state"
+              src={normalState}
+              alt="Raspberry Pi Pico 2 air-quality monitor operating in its normal state"
               layout="constrained"
-              widths={[360, 560]}
+              widths={[520, 760, 980]}
             />
-            <figcaption>Alert response</figcaption>
+            <figcaption>
+              <span class="image-status"><span aria-hidden="true" /> Prototype operational</span>
+              <span>Normal state</span>
+            </figcaption>
           </figure>
-          <figure class="project-image">
-            <Image
-              src={wiringDiagram}
-              alt="Annotated wiring for the Pico 2 air-quality monitor"
-              layout="constrained"
-              widths={[360, 560]}
-            />
-            <figcaption>Documented wiring</figcaption>
-          </figure>
-        </div>
-        <figure class="project-image project-diagram">
-          <Image
-            src={stateMachine}
-            alt="Simplified state machine for the air-quality monitor"
-            layout="constrained"
-            widths={[520, 760, 980]}
-          />
-          <figcaption>Designed state behavior</figcaption>
-        </figure>
-      </div>
-    ) : (
-      <div class="development-visual" aria-label="Current project bring-up evidence">
-        <div class="development-labels">
-          <span>Repository snapshot</span>
-          <span>Milestone 01</span>
-        </div>
-        <div class="console-window">
-          <div class="console-header">
-            <span />
-            <span />
-            <span />
-            <p>src/main.py</p>
+          <div class="project-thumbnails">
+            <figure class="project-image">
+              <Image
+                src={alertState}
+                alt="Air-quality monitor displaying its alert state"
+                layout="constrained"
+                widths={[360, 560]}
+              />
+              <figcaption>Alert response</figcaption>
+            </figure>
+            <figure class="project-image">
+              <Image
+                src={wiringDiagram}
+                alt="Annotated wiring for the Pico 2 air-quality monitor"
+                layout="constrained"
+                widths={[360, 560]}
+              />
+              <figcaption>Documented wiring</figcaption>
+            </figure>
           </div>
-          <pre><code><span class="code-keyword">import</span> sys
+          <figure class="project-image project-diagram">
+            <Image
+              src={stateMachine}
+              alt="Simplified state machine for the air-quality monitor"
+              layout="constrained"
+              widths={[520, 760, 980]}
+            />
+            <figcaption>Designed state behavior</figcaption>
+          </figure>
+        </div>
+      ) : (
+        <div class="development-visual" aria-label="Current project bring-up evidence">
+          <div class="development-labels">
+            <span>Repository snapshot</span>
+            <span>Milestone 01</span>
+          </div>
+          <div class="console-window">
+            <div class="console-header">
+              <span /><span /><span />
+              <p>src/main.py</p>
+            </div>
+            <pre><code><span class="code-keyword">import</span> sys
 
 <span class="code-function">print</span>(<span class="code-string">"Hello from the Raspberry Pi Pico 2!"</span>)
 <span class="code-function">print</span>(<span class="code-string">"Implementation:"</span>, sys.implementation.name)
 <span class="code-function">print</span>(<span class="code-string">"Version:"</span>, sys.implementation.version)
 <span class="code-function">print</span>(<span class="code-string">"Board:"</span>, sys.implementation._machine)</code></pre>
+          </div>
+          <div class="development-flow" aria-hidden="true">
+            <span>Runtime bring-up</span><b>→</b><span>Sensor selection</span><b>→</b><span>State validation</span>
+          </div>
+          <p class="integrity-note">
+            Verified so far: the Pico 2 runtime. Presence sensing, lighting,
+            calibration, and state behavior remain future implementation work.
+          </p>
         </div>
-        <div class="development-flow" aria-hidden="true">
-          <span>Runtime bring-up</span>
-          <b>→</b>
-          <span>Sensor selection</span>
-          <b>→</b>
-          <span>State validation</span>
-        </div>
-        <p class="integrity-note">
-          Current scope is labeled deliberately: verified bring-up, with sensing
-          and decision logic still to be implemented and tested.
-        </p>
-      </div>
-    )
-  }
+      )
+    }
+  </div>
 
   <div class="project-content">
     <div class="project-meta-row">
@@ -108,21 +102,11 @@ const isPrototype = data.visual === "prototype";
     <p class="project-summary">{data.summary}</p>
 
     <dl class="metric-grid">
-      {data.metrics.map((metric) => (
-        <div>
-          <dt>{metric.value}</dt>
-          <dd>{metric.label}</dd>
-        </div>
-      ))}
+      {data.metrics.map((metric) => <div><dt>{metric.value}</dt><dd>{metric.label}</dd></div>)}
     </dl>
 
     <div class="project-story">
-      {data.story.map((item) => (
-        <div>
-          <span>{item.label}</span>
-          <p>{item.copy}</p>
-        </div>
-      ))}
+      {data.story.map((item) => <div><span>{item.label}</span><p>{item.copy}</p></div>)}
     </div>
 
     <ul class="technology-list" aria-label={`${data.shortTitle} technologies`}>
@@ -133,9 +117,7 @@ const isPrototype = data.visual === "prototype";
       data.nextSteps.length > 0 && (
         <details class="next-steps">
           <summary>Engineering next steps</summary>
-          <ul>
-            {data.nextSteps.map((step) => <li>{step}</li>)}
-          </ul>
+          <ul>{data.nextSteps.map((step) => <li>{step}</li>)}</ul>
         </details>
       )
     }

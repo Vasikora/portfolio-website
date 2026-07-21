@@ -18,67 +18,97 @@ const email = "Vasilisatarasenko001@gmail.com";
 
   <main id="main-content">
     <section class="hero" id="top">
-      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-decoration hero-decoration-one" aria-hidden="true"></div>
+      <div class="hero-decoration hero-decoration-two" aria-hidden="true"></div>
       <div class="shell hero-layout">
         <div class="hero-copy">
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            Electrical engineering · Embedded systems
+            <span class="eyebrow-mark" aria-hidden="true">✦</span>
+            UNT electrical engineering · Class of 2028
           </p>
-          <h1>Engineering systems that can be <em>measured, tested, and trusted.</em></h1>
+          <h1>Curious about every system, <em>from the inside out.</em></h1>
           <p class="hero-intro">
-            I’m Vasilisa Tarasenko, a rising third-year Electrical Engineering
-            student at the University of North Texas. I build embedded systems
-            by connecting sensor behavior, state-driven firmware, hardware
-            feedback, and clear technical evidence.
+            I’m Vasilisa Tarasenko, an Electrical Engineering student building
+            hands-on experience across embedded hardware and firmware. I enjoy
+            tracing how individual components become a system that is useful,
+            understandable, and dependable.
           </p>
+
+          <div class="availability-pill">
+            <span aria-hidden="true"></span>
+            Seeking a Summer 2027 engineering internship
+          </div>
 
           <div class="hero-actions">
             <a class="button button-primary" href="#work">
-              Review my engineering work <span aria-hidden="true">↘</span>
+              Explore my projects <span aria-hidden="true">↓</span>
             </a>
             <a class="button button-secondary" href={`mailto:${email}`}>
-              Discuss an internship
+              Start a conversation
             </a>
           </div>
-
-          <dl class="hero-facts">
-            <div><dt>Education</dt><dd>B.S. Electrical Engineering</dd></div>
-            <div><dt>Academic stage</dt><dd>Rising third-year student</dd></div>
-            <div><dt>Current focus</dt><dd>Embedded hardware + firmware</dd></div>
-          </dl>
         </div>
 
-        <aside class="signal-card" aria-label="Engineering portfolio summary">
-          <div class="signal-card-header">
-            <span>Engineering record</span>
-            <span class="live-label"><span aria-hidden="true"></span> Active</span>
+        <aside class="direction-card" aria-label="Current engineering direction">
+          <div class="direction-card-topline">
+            <span>My engineering direction</span>
+            <span>2026—2028</span>
           </div>
-          <div class="signal-readout">
-            <p>Current direction</p>
-            <strong>Embedded systems</strong>
-            <span>Sense · Decide · Communicate · Verify</span>
+          <div class="direction-orbit" aria-hidden="true">
+            <span class="orbit-core">VT</span>
+            <span class="orbit-node node-one"></span>
+            <span class="orbit-node node-two"></span>
+            <span class="orbit-node node-three"></span>
           </div>
-          <div class="portfolio-counts">
-            <div><strong>01</strong><span>validated prototype</span></div>
-            <div><strong>01</strong><span>project in development</span></div>
-            <div><strong>02</strong><span>public engineering repositories</span></div>
-          </div>
-          <ul class="focus-list">
-            <li><span>01</span>Sensor integration</li>
-            <li><span>02</span>State-machine design</li>
-            <li><span>03</span>Hardware debugging</li>
-          </ul>
+          <dl class="direction-list">
+            <div><dt>Building now</dt><dd>Embedded systems</dd></div>
+            <div><dt>Growing into</dt><dd>Controls · Power · Robotics</dd></div>
+            <div><dt>Long-term goal</dt><dd>Aerospace engineering</dd></div>
+          </dl>
         </aside>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Technical focus">
-      <div class="shell proof-grid">
-        <p><span>Platform</span>Raspberry Pi Pico 2</p>
-        <p><span>Firmware</span>MicroPython · Python</p>
-        <p><span>Interfaces</span>I²C · GPIO</p>
-        <p><span>Practice</span>Calibrate · Test · Document</p>
+    <section class="quick-facts" aria-label="Portfolio highlights">
+      <div class="shell quick-facts-grid">
+        <p><span>Degree</span>B.S. Electrical Engineering</p>
+        <p><span>Languages</span>English · Russian</p>
+        <p><span>Current platform</span>Raspberry Pi Pico 2</p>
+        <p><span>Working style</span>Patient · Meticulous · Collaborative</p>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="shell about-layout">
+        <div class="about-heading">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> A little about me</p>
+          <h2>I like understanding how the pieces become a system.</h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">
+            Electrical components shape so much of everyday life. I chose this
+            field because I want to understand machines beyond what they do—I
+            want to understand how and why they work.
+          </p>
+          <p>
+            I moved to the United States from Russia in 2018 and grew up in a
+            family of engineers. That background made technical curiosity feel
+            natural, while adapting to a new country strengthened my persistence
+            and willingness to keep learning.
+          </p>
+          <p>
+            I work patiently and pay close attention to small details. When a
+            team loses direction or a problem feels overwhelming, I naturally
+            help bring structure: identify the next step, work through it, and
+            keep the group moving together.
+          </p>
+          <div class="personal-tags" aria-label="Personal strengths">
+            <span>Native Russian</span>
+            <span>Fluent English</span>
+            <span>Quick learner</span>
+            <span>Calm under pressure</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -86,12 +116,12 @@ const email = "Vasilisatarasenko001@gmail.com";
       <div class="shell">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Selected engineering work</p>
-            <h2>Evidence first. Every claim tied to the work.</h2>
+            <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Selected engineering work</p>
+            <h2>Projects I can explain honestly and in detail.</h2>
           </div>
           <p>
-            One completed prototype with recorded state-transition evidence, and
-            one developing concept shown at its actual verified stage.
+            I include the evidence behind each project and clearly separate
+            completed behavior from work that is still being developed.
           </p>
         </div>
         <div class="project-stack">
@@ -100,61 +130,91 @@ const email = "Vasilisatarasenko001@gmail.com";
       </div>
     </section>
 
-    <section class="section process-section" id="about">
-      <div class="shell process-layout">
-        <div class="process-intro">
-          <p class="eyebrow">Engineering approach</p>
-          <h2>Curiosity, made observable.</h2>
-          <p>
-            I am developing a disciplined process for work where hardware
-            behavior, software decisions, and human feedback must agree.
-          </p>
+    <section class="section approach-section" aria-labelledby="approach-title">
+      <div class="shell">
+        <div class="section-heading compact-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> How I work</p>
+            <h2 id="approach-title">Step by step, with the whole system in view.</h2>
+          </div>
         </div>
-        <ol class="process-list">
-          <li>
-            <span>01</span>
-            <div><h3>Frame the system</h3><p>Define inputs, outputs, interfaces, constraints, and failure modes before implementation.</p></div>
-          </li>
-          <li>
-            <span>02</span>
-            <div><h3>Make behavior visible</h3><p>Use explicit states, telemetry, diagrams, and hardware feedback so decisions can be traced.</p></div>
-          </li>
-          <li>
-            <span>03</span>
-            <div><h3>Test the transitions</h3><p>Exercise real conditions, record outcomes, and refine thresholds or timing from evidence.</p></div>
-          </li>
-          <li>
-            <span>04</span>
-            <div><h3>Document the limits</h3><p>Separate validated behavior from future work so another engineer can evaluate the result honestly.</p></div>
-          </li>
-        </ol>
+        <div class="approach-grid">
+          <article>
+            <span class="soft-number">01</span>
+            <h3>Build progressively</h3>
+            <p>I add and verify components one at a time so each part has a clear role before the full system comes together.</p>
+          </article>
+          <article>
+            <span class="soft-number">02</span>
+            <h3>Trace the fault</h3>
+            <p>I check software, wiring, interfaces, and hardware instead of assuming the first visible symptom is the root cause.</p>
+          </article>
+          <article>
+            <span class="soft-number">03</span>
+            <h3>Create calm</h3>
+            <p>When a group needs direction, I help turn uncertainty into smaller decisions the team can work through together.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section class="section skills-section" id="skills">
-      <div class="shell">
-        <div class="section-heading compact-heading">
-          <div>
-            <p class="eyebrow">Technical foundation</p>
-            <h2>Growing across the hardware–software boundary.</h2>
-          </div>
+      <div class="shell skills-layout">
+        <div class="skills-intro">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Technical foundation</p>
+          <h2>Growing across the hardware–software boundary.</h2>
+          <p>
+            I distinguish between the tools I use in current projects, the
+            technologies I have encountered in coursework and labs, and the
+            areas I want to develop next.
+          </p>
         </div>
-        <div class="skill-grid">
+        <div class="skill-groups">
           <article>
-            <span class="skill-number">01</span>
-            <h3>Embedded & electronics</h3>
-            <ul><li>Raspberry Pi Pico 2</li><li>MicroPython</li><li>I²C and GPIO</li><li>Environmental sensors</li><li>OLED, LEDs, and buzzers</li></ul>
+            <span>Hands-on now</span>
+            <h3>Embedded development</h3>
+            <ul>
+              <li>Raspberry Pi Pico 2</li><li>Python & MicroPython</li><li>I²C & GPIO</li>
+              <li>Sensors & OLED displays</li><li>Git & GitHub</li><li>Thonny & PyCharm</li>
+            </ul>
           </article>
           <article>
-            <span class="skill-number">02</span>
-            <h3>Engineering methods</h3>
-            <ul><li>State-machine design</li><li>Baseline calibration</li><li>Hysteresis and timing</li><li>Fault handling</li><li>Hardware debugging</li></ul>
+            <span>Academic & lab exposure</span>
+            <h3>Engineering tools</h3>
+            <ul>
+              <li>CAD</li><li>MATLAB</li><li>Arduino</li><li>C/C++</li>
+              <li>Soldering</li><li>Oscilloscope operation</li>
+            </ul>
           </article>
           <article>
-            <span class="skill-number">03</span>
-            <h3>Tools & communication</h3>
-            <ul><li>Python</li><li>Git and GitHub</li><li>PlantUML</li><li>Technical documentation</li><li>Test evidence and analysis</li></ul>
+            <span>Building toward</span>
+            <h3>Future direction</h3>
+            <ul>
+              <li>Controls</li><li>Power systems</li><li>Robotics</li>
+              <li>CAD workflows</li><li>Project coordination</li><li>Aerospace systems</li>
+            </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section life-section" aria-labelledby="life-title">
+      <div class="shell life-layout">
+        <div class="life-card life-card-primary">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Outside engineering</p>
+          <h2 id="life-title">Energy for the work starts away from the desk.</h2>
+          <p>
+            I lead an active, healthy lifestyle and make regular workouts part
+            of my routine. Hiking and traveling help me stay curious, while
+            caring for plants and animals gives me a quieter way to reset.
+          </p>
+        </div>
+        <div class="life-notes" aria-label="Personal interests">
+          <span>Regular workouts</span>
+          <span>Hiking</span>
+          <span>Travel</span>
+          <span>Plants</span>
+          <span>Animal care</span>
         </div>
       </div>
     </section>
@@ -162,14 +222,18 @@ const email = "Vasilisatarasenko001@gmail.com";
     <section class="section education-section" aria-labelledby="education-title">
       <div class="shell education-card">
         <div>
-          <p class="eyebrow">Education</p>
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Education & next step</p>
           <h2 id="education-title">University of North Texas</h2>
-          <p>Bachelor of Science in Electrical Engineering</p>
+          <p>Bachelor of Science in Electrical Engineering · Expected May 2028</p>
         </div>
-        <div class="education-year">
-          <span>Upcoming</span>
-          <strong>Year 3</strong>
-          <p>Building a deeper foundation in circuits, embedded systems, programming, and engineering analysis.</p>
+        <div class="education-goal">
+          <span>Internship goal</span>
+          <strong>Summer 2027</strong>
+          <p>
+            Seeking an opportunity in embedded systems, electronics, CAD-supported
+            electrical design, or engineering project coordination, with a
+            long-term goal of contributing to aerospace systems.
+          </p>
         </div>
       </div>
     </section>
@@ -177,11 +241,14 @@ const email = "Vasilisatarasenko001@gmail.com";
     <section class="contact-section" id="contact">
       <div class="shell contact-layout">
         <div>
-          <p class="eyebrow eyebrow-light">Internship conversations</p>
-          <h2>Looking for an engineer in the making?</h2>
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Let’s connect</p>
+          <h2>Have an internship where curiosity and careful work matter?</h2>
         </div>
         <div class="contact-copy">
-          <p>I’m interested in opportunities to learn, contribute, and build at the intersection of electronics and software.</p>
+          <p>
+            I would be glad to discuss how I can learn, contribute, and grow
+            alongside your engineering team.
+          </p>
           <a class="contact-email" href={`mailto:${email}`}>{email} <span aria-hidden="true">↗</span></a>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/vasilisatarasenko/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>

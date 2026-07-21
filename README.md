@@ -1,6 +1,6 @@
 # Vasilisa Tarasenko — Astro Portfolio
 
-The public Astro source for Vasilisa Tarasenko's electrical engineering portfolio. The site presents verified embedded-systems work, engineering process, technical skills, education, and contact information.
+The public Astro source for Vasilisa Tarasenko's electrical engineering portfolio. The site combines a light, accessible editorial design with verified embedded-systems work, engineering process, technical skills, personal background, education, and internship goals.
 
 **Live website:** [vasikora.github.io/portfolio-website](https://vasikora.github.io/portfolio-website/)
 
@@ -8,6 +8,8 @@ The public Astro source for Vasilisa Tarasenko's electrical engineering portfoli
 
 - Raspberry Pi Pico 2 Air Quality Event Monitor — validated prototype with recorded state-transition evidence
 - Raspberry Pi Pico 2 Smart Desk Presence Monitor — clearly labeled in-development project with verified platform bring-up
+
+Projects without sufficient records or a contribution history that Vasilisa can confidently explain are intentionally omitted.
 
 ## Local development
 

@@ -16,6 +16,7 @@ technologies:
   - I²C + GPIO
   - SSD1306 OLED
   - PlantUML
+  - Thonny
 metrics:
   - value: "15"
     label: baseline samples
@@ -25,9 +26,9 @@ metrics:
     label: stable recovery
 story:
   - label: Challenge
-    copy: Translate changing sensor values into feedback that remains understandable without flickering around decision thresholds.
+    copy: Identify whether unexpected behavior came from firmware, wiring, communication interfaces, or a physical component while keeping the system feedback understandable.
   - label: Design
-    copy: Combined baseline-relative detection, alert precedence, separate entry and recovery thresholds, timed recovery, and explicit system states.
+    copy: Built the monitor step by step, then combined baseline-relative detection, alert precedence, separate entry and recovery thresholds, timed recovery, and explicit system states.
   - label: Validation
     copy: Recorded tests captured Normal → Spike Detected → Alert → Recovery behavior and matched the configured humidity thresholds.
 nextSteps:
