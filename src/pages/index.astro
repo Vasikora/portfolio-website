@@ -10,6 +10,7 @@ const projects = (await getCollection("projects")).sort(
 );
 
 const email = "Vasilisatarasenko001@gmail.com";
+const emailHref = `mailto:${email}?subject=${encodeURIComponent("Engineering internship opportunity")}`;
 ---
 
 <BaseLayout>
@@ -43,8 +44,8 @@ const email = "Vasilisatarasenko001@gmail.com";
             <a class="button button-primary" href="#work">
               Explore my projects <span aria-hidden="true">↓</span>
             </a>
-            <a class="button button-secondary" href={`mailto:${email}`}>
-              Start a conversation
+            <a class="button button-secondary" href="#contact">
+              Contact options <span aria-hidden="true">↓</span>
             </a>
           </div>
         </div>
@@ -249,10 +250,20 @@ const email = "Vasilisatarasenko001@gmail.com";
             I would be glad to discuss how I can learn, contribute, and grow
             alongside your engineering team.
           </p>
-          <a class="contact-email" href={`mailto:${email}`}>{email} <span aria-hidden="true">↗</span></a>
+          <div class="contact-options">
+            <a class="contact-option" href={emailHref}>
+              <span>Email</span>
+              <strong>{email}</strong>
+              <small>Open your preferred email application <b aria-hidden="true">↗</b></small>
+            </a>
+            <a class="contact-option" href="https://www.linkedin.com/in/vasilisatarasenko/" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span>
+              <strong>Connect or send me a message</strong>
+              <small>Open my LinkedIn profile <b aria-hidden="true">↗</b></small>
+            </a>
+          </div>
           <div class="social-links">
-            <a href="https://www.linkedin.com/in/vasilisatarasenko/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/Vasikora" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Vasikora" target="_blank" rel="noreferrer">View my GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
