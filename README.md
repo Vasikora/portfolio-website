@@ -2,7 +2,9 @@
 
 The public Astro source for Vasilisa Tarasenko's electrical engineering portfolio. The site combines a light, accessible editorial design with verified embedded-systems work, engineering process, technical skills, personal background, education, and internship goals.
 
-**Live website:** [vasikora.github.io/portfolio-website](https://vasikora.github.io/portfolio-website/)
+**Live website:** [vasikora.github.io](https://vasikora.github.io/)
+
+The repository is named `vasikora.github.io` so GitHub Pages serves the portfolio at the root address. The previous `/portfolio-website/` link redirects to the homepage.
 
 ## Projects presented
 
